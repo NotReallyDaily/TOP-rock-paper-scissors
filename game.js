@@ -16,4 +16,16 @@ function getComputerChoice() {
         }
 }
 
-console.log(getComputerChoice());
+function getHumanChoice() {
+    let humanChoice = prompt('Enter "rock", "paper", or "scissors"');
+        if (humanChoice === "rock") {
+            return "rock";
+        } else if (humanChoice === "paper") {
+            return "paper";
+        } else if (humanChoice === "scissors") {
+            return "scissors";
+        } else { return "This is not a valid choice :(";}
+
+}
+
+console.log(getHumanChoice());
