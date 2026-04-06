@@ -18,13 +18,20 @@ function getComputerChoice() {
 
 function getHumanChoice() {
     let humanChoice = prompt('Enter "rock", "paper", or "scissors"');
-        if (humanChoice === "rock") {
+        if (humanChoice.toLowerCase() === "rock") {
             return "rock";
-        } else if (humanChoice === "paper") {
+        } else if (humanChoice.toLowerCase() === "paper") {
             return "paper";
-        } else if (humanChoice === "scissors") {
+        } else if (humanChoice.toLowerCase() === "scissors") {
             return "scissors";
         } else { return "This is not a valid choice :(";}
+
+}
+
+let humanScore = 0;
+let computerScore = 0;
+
+function playRound(humanChoice, computerChoice) {
 
 }
 
