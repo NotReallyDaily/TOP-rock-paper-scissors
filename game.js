@@ -1,10 +1,3 @@
-/*
-Generate computer's choice
-Take human input
-Figure out which is stronger
-Return winner
-*/
-
 function getComputerChoice() {
     let computerChoice = (Math.floor(Math.random() * 3) + 1);
     if (computerChoice === 1) {
@@ -30,7 +23,7 @@ function getHumanChoice() {
 
 
 function playGame() {
-    
+
     let humanScore = 0;
     let computerScore = 0;
 
