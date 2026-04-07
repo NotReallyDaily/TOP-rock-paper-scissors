@@ -24,41 +24,49 @@ function getHumanChoice() {
         return "paper";
     } else if (humanChoice.toLowerCase() === "scissors") {
         return "scissors";
-    } 
+    }
 
 }
 
 
+function playGame() {
+    
+    let humanScore = 0;
+    let computerScore = 0;
 
+    function playRound() {
 
-let humanScore = 0;
-let computerScore = 0;
+        let humanChoice = getHumanChoice();
+        let computerChoice = getComputerChoice();
 
-function playRound() {
-    let humanChoice = getHumanChoice();
-    let computerChoice = getComputerChoice();
-
-    if (humanChoice === computerChoice) {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}...
-        It's a tie!
+        if (humanChoice === computerChoice) {
+            return `The computer chose ${computerChoice} and you chose ${humanChoice}...
+It's a tie!
 The computer's score is: ${computerScore}. Your score is: ${humanScore}`;
-    } else if ((humanChoice === "rock" && computerChoice === "paper")) {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}...
+        } else if ((humanChoice === "rock" && computerChoice === "paper")) {
+            return `The computer chose ${computerChoice} and you chose ${humanChoice}...
 You lose!
-The computer's score is: ${computerScore + 1}. Your score is: ${humanScore}`;
-    } else if (humanChoice === "paper" && computerChoice === "scissors") {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}...
+The computer's score is: ${++computerScore}. Your score is: ${humanScore}`;
+        } else if (humanChoice === "paper" && computerChoice === "scissors") {
+            return `The computer chose ${computerChoice} and you chose ${humanChoice}...
 You lose!
-The computer's score is: ${computerScore + 1}. Your score is: ${humanScore}`; 
-    } else if (humanChoice === "scissors" && computerChoice === "rock") {
-        return `The computer chose ${computerChoice + 1} and you chose ${humanChoice}...
+The computer's score is: ${++computerScore}. Your score is: ${humanScore}`;
+        } else if (humanChoice === "scissors" && computerChoice === "rock") {
+            return `The computer chose ${computerChoice + 1} and you chose ${humanChoice}...
 You lose!
-The computer's score is: ${computerScore + 1}. Your score is: ${humanScore}`;
-    } else {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}...
+The computer's score is: ${++computerScore}. Your score is: ${humanScore}`;
+        } else {
+            return `The computer chose ${computerChoice} and you chose ${humanChoice}...
 You win!
-The computer's score is: ${computerScore}. Your score is: ${humanScore + 1}`;
-    } 
+The computer's score is: ${computerScore}. Your score is: ${++humanScore}`;
+        }
+    }
+
+    console.log(playRound())
+    console.log(playRound())
+    console.log(playRound())
+    console.log(playRound())
+    console.log(playRound())
 }
 
-console.log(playRound());
+console.log(playGame())
