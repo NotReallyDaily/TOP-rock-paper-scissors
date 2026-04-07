@@ -29,6 +29,8 @@ function getHumanChoice() {
 }
 
 
+
+
 let humanScore = 0;
 let computerScore = 0;
 
@@ -37,15 +39,25 @@ function playRound() {
     let computerChoice = getComputerChoice();
 
     if (humanChoice === computerChoice) {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}... It's a tie!`;
+        return `The computer chose ${computerChoice} and you chose ${humanChoice}...
+        It's a tie!
+The computer's score is: ${computerScore}. Your score is: ${humanScore}`;
     } else if ((humanChoice === "rock" && computerChoice === "paper")) {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}... You lose!`;
+        return `The computer chose ${computerChoice} and you chose ${humanChoice}...
+You lose!
+The computer's score is: ${computerScore + 1}. Your score is: ${humanScore}`;
     } else if (humanChoice === "paper" && computerChoice === "scissors") {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}... You lose!`; 
+        return `The computer chose ${computerChoice} and you chose ${humanChoice}...
+You lose!
+The computer's score is: ${computerScore + 1}. Your score is: ${humanScore}`; 
     } else if (humanChoice === "scissors" && computerChoice === "rock") {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}... You lose!`;
+        return `The computer chose ${computerChoice + 1} and you chose ${humanChoice}...
+You lose!
+The computer's score is: ${computerScore + 1}. Your score is: ${humanScore}`;
     } else {
-        return `The computer chose ${computerChoice} and you chose ${humanChoice}... You win!`;
+        return `The computer chose ${computerChoice} and you chose ${humanChoice}...
+You win!
+The computer's score is: ${computerScore}. Your score is: ${humanScore + 1}`;
     } 
 }
 
